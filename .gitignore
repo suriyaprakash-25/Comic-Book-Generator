@@ -1,5 +1,4 @@
 # Environment
-.env
 *.env.local
 .env.*.local
 
@@ -20,7 +19,6 @@ dist/
 .npm
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -33,3 +31,4 @@ Thumbs.db
 *.log
 output/
 generated_comics/
+config.bat
