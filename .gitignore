@@ -31,4 +31,8 @@ Thumbs.db
 *.log
 output/
 generated_comics/
-config.bat
+
+# environment files
+.env
+.env.*
+!.env.example
